@@ -1,9 +1,8 @@
-Welcome to the BENI's TRPG wiki!
+Welcome to the BENI's TRPG wiki!  
+![daisu](https://pbs.twimg.com/media/CPQ4hwFUcAAM5qB.jpg)
 # SESSION_LOG
 ## KIBOMEN 
-### #1 roll!roll!roll!
-[story&data]()
-
+### [#1 roll!roll!roll!]()
 [CharacterList](https://github.com/taiga-sugishita/TRPG/wiki/K_Character)
 
 
