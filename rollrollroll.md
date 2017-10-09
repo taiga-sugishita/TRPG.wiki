@@ -1,4 +1,5 @@
 # KIBOMEN SESSION#1 roll!roll!roll!
+[CharacterList](https://github.com/taiga-sugishita/TRPG/wiki/K_Character)
 テーマ＝振って振って振りまくれ
 
 ## 今回予告
