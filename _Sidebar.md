@@ -1,0 +1,1 @@
+[go top](https://github.com/taiga-sugishita/TRPG/wiki)
