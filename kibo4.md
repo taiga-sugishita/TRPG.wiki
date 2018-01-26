@@ -20,6 +20,7 @@ LEVEL5スタート
 roll or choice
 choice : 3 2 2 1 0 0
 ~~~  
+
 [キャラクターリスト](https://github.com/taiga-sugishita/TRPG/wiki/Character3)
 ## 舞台
 ルキスラ帝国領外縁部、開拓村
